@@ -44,4 +44,4 @@ egui_kittest = { version = "0.37", features = ["wgpu", "snapshot", "eframe"] }
 winresource = "0.1"
 
 [target.'cfg(windows)'.dependencies]
-windows-sys = { version = "0.61", features = ["Win32_UI_WindowsAndMessaging"] }
+windows-sys = { version = "0.61", features = ["Win32_UI_WindowsAndMessaging", "Win32_Globalization"] }
