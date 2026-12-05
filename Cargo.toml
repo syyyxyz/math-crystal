@@ -1,6 +1,6 @@
 [package]
 name = "math-crystal"
-version = "0.1.3"
+version = "0.1.4"
 edition = "2024"
 rust-version = "1.85"
 description = "Math-crystal: a fast, compact visual math workbench"
